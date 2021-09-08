@@ -11,6 +11,9 @@ We printed our STL files with the 3D printer, Ultimaker S5. Gaps between the joi
 
 # Video
 [Link for Youtube Video](https://youtu.be/Ng3JKJa4TGE)
+# STL files
+[STL files for all parts](https://github.com/francoismenez/modular_robots_with_ROBOTIS_XL430/tree/main/STLs)
+
 # CAD file
 [3D cad file (igs)](https://github.com/francoismenez/modular_robots_with_ROBOTIS_XL430/tree/main/3Dcad)
 
