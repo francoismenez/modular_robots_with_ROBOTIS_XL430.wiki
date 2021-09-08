@@ -5,10 +5,14 @@ This robot consists of the base, motor, end, and extension links, and the connec
 
 We printed our STL files with the 3D printer, Ultimaker S5. Gaps between the joineries are optimized for the printer. Printing by other printers might need to adjust the gaps of Shippasami-tsugi.
 
-# Video
-[Link for Youtube Video](https://youtu.be/Ng3JKJa4TGE)
+
 # Assembly Examples 
 ![](https://github.com/francoismenez/modular_robots_with_ROBOTIS_XL430/blob/main/figure/design_examples.jpg)
+
+# Video
+[Link for Youtube Video](https://youtu.be/Ng3JKJa4TGE)
+# CAD file
+[3D cad file (igs)](https://github.com/francoismenez/modular_robots_with_ROBOTIS_XL430/tree/main/3Dcad)
 
 # Construction of link components
 ## Base Link
