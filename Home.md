@@ -7,6 +7,7 @@ We printed our STL files with the 3D printer, Ultimaker S5. **Gaps between the j
 
 
 # Assembly Examples 
+The examples show only two-DOF manipulators with various link lengths. However, we can connect more joints in series to do some experiments of redundant manipulators. 
 ![](https://github.com/francoismenez/modular_robots_with_ROBOTIS_XL430/blob/main/figure/design_examples.jpg)
 
 # Video
