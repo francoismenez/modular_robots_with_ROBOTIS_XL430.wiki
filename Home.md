@@ -3,7 +3,7 @@ Welcome to the modular_robots_with_ROBOTIS_XM430 wiki!
 This page provides the hardware and software materials for easy-assemblable modular robots for student experiments.
 This robot consists of the base, motor, end, and extension links, and the connection is based on Shippasami-tsugi, a Japanese wooden Joinery technique without any glue, nails, and screws; we, therefore, easily change the length of links, and can assemble them in minutes.
 
-We printed our STL files with the 3D printer, Ultimaker S5. **Gaps between the joineries are optimized for the printer**. Printing by other printers might need to adjust the gaps of Shippasami-tsugi.
+We printed our STL files with the 3D printer, Ultimaker S5. **Gaps between the joineries are optimized for the printer**. Printing by other printers might require adjusting the gaps of Shippasami-tsugi.
 
 
 # Assembly Examples 
