@@ -10,8 +10,8 @@ We printed our STL files with the 3D printer, Ultimaker S5. **Gaps between the j
 ## Original kit
 The examples show only two-DOF manipulators with various link lengths. However, we can connect more joints in series to do some experiments of redundant manipulators. 
 ![](https://github.com/francoismenez/modular_robots_with_ROBOTIS_XL430/blob/main/figure/design_examples.jpg)
-## New extended kits
-We developed new extended parts for multiple link mechanisms that enable us to assemble hands and parallel robots. The left and right figures show examples of a two-fingered 3DOF robotic hand and a three-link planar parallel robot. As shown in the figures, the base link has multiple slots to fix multiple motors on the base. The new base link uses OpenCR 1.0 instead of OpenCM9.04. 
+## New extended kits(2022/09/04)
+We has released new extended parts for multiple link mechanisms that enable us to assemble hands and parallel robots. The left and right figures show examples of a two-fingered 3DOF robotic hand and a three-link planar parallel robot. As shown in the figures, the base link has multiple slots to fix multiple motors on the base. The new base link uses OpenCR 1.0 instead of OpenCM9.04. 
 
 <img src="https://github.com/francoismenez/modular_robots_with_ROBOTIS_XL430/blob/main/figure/3x3hand.jpg" height = "400px" >
 <img src="https://github.com/francoismenez/modular_robots_with_ROBOTIS_XL430/blob/main/figure/parallel_robots_3link.jpg" height = "400px" >
