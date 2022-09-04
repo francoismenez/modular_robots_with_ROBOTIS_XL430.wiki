@@ -28,8 +28,8 @@ The examples show only two-DOF manipulators with various link lengths. However, 
 
 # New extended kits
 We developed new extended parts for planar parallel robots and robotic hands. 
-<img src="[画像URL](https://github.com/francoismenez/modular_robots_with_ROBOTIS_XL430/blob/main/figure/3x3hand.jpg)" width = "220px" >
-<img src="[画像URL](https://github.com/francoismenez/modular_robots_with_ROBOTIS_XL430/blob/main/figure/parallel_robots_3link.jpg)" width = "220px" >
+<img src="https://github.com/francoismenez/modular_robots_with_ROBOTIS_XL430/blob/main/figure/3x3hand.jpg" width = "220px" >
+<img src="https://github.com/francoismenez/modular_robots_with_ROBOTIS_XL430/blob/main/figure/parallel_robots_3link.jpg" width = "220px" >
 
 
 <a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-nc-sa/4.0/88x31.png" /></a><br />This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/">Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License</a>.
