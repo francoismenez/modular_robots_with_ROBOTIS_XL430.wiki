@@ -16,6 +16,10 @@ We developed new extended parts for multiple link mechanisms that enable us to a
 <img src="https://github.com/francoismenez/modular_robots_with_ROBOTIS_XL430/blob/main/figure/3x3hand.jpg" height = "400px" >
 <img src="https://github.com/francoismenez/modular_robots_with_ROBOTIS_XL430/blob/main/figure/parallel_robots_3link.jpg" height = "400px" >
 
+The motor connector is modified to extend the motion range as follows:
+
+<img src="https://github.com/francoismenez/modular_robots_with_ROBOTIS_XL430/blob/main/figure/motor_connector_comparison.jpg" height = "400px" >
+
 # Video
 [Link for Youtube Video](https://youtu.be/Ng3JKJa4TGE)
 # STL files
