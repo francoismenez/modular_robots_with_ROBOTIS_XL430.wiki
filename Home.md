@@ -1,4 +1,4 @@
-Welcome to the modular_robots_with_ROBOTIS_XM430 wiki!
+Welcome to the modular_robots_with_ROBOTIS_XL430 wiki!
 # Overview
 This page provides the hardware and software materials for easy-assemblable modular robots for student experiments.
 This robot consists of the base, motor, end, and extension links, and the connection is based on Shippasami-tsugi, a Japanese wooden Joinery technique without any glue, nails, and screws; we, therefore, easily change the length of links, and can assemble them in minutes.
